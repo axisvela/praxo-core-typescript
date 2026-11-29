@@ -9,10 +9,9 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Package | `@axisvela/praxo-core` |
 | Registry | [npm](https://www.npmjs.com/package/@axisvela/praxo-core/v/0.10.1) |
 | Install | `npm install @axisvela/praxo-core@0.10.1` |
-| Source version | `0.10.1` |
+| Source version | `0.11.0` |
 | Published version | `0.10.1` |
-| Publication status | published |
-| Canonical source tag | [`typescript/v0.10.1`](https://github.com/axisvela/praxo-core/tree/typescript/v0.10.1) |
+| Publication status | published 0.10.1; source 0.11.0 is unreleased and untagged |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.2.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/typescript/ |
