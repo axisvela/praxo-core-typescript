@@ -127,7 +127,12 @@ Scenario-oriented tutorials live under `language/typescript/Tutorial`. Planning 
 
 ## Reference Applications
 
-No accepted end-to-end reference application is recorded for this language yet. Candidate goals are tracked in the [Reference Application Portfolio](https://axisvela.github.io/praxo-core/project/planning/roadmap/#reference-application-portfolio).
+Reference application sources live under `language/typescript/application`. See each README for implementation scope and validation status.
+
+| Path | What it shows |
+| --- | --- |
+| [application](language/typescript/application) | PRAXO-CORE embeds into a host application without replacing application-owned identity, storage, review or business effects. |
+| [storefront](language/typescript/application/storefront) | An AI-native Next.js reference application. An authenticated analyst asks for a storefront product; the agent searches the tenant catalogue, quotes the cart and creates a review-only draft order. A separate reviewer approves or rejects the draft. The agent never executes checkout, payment or refund. |
 
 ## Verify
 
