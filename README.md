@@ -53,7 +53,12 @@ class EchoModel {
 const tools = new Registry();
 tools.register(new FuncTool("echo", "Echo", (args) => args));
 
-const agent = new Agent({ model: new EchoModel(), tools });
+const agent = new Agent({
+  model: new EchoModel(),
+  tools,
+  allowedTools: ["echo"],
+  policy: { authorize: () => ({ allowed: true }) },
+});
 const result = await agent.run({ id: "session-1" }, "hi");
 console.log(result.output, result.steps, result.usage);
 ```
