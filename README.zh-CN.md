@@ -11,12 +11,12 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 包名 | `@axisvela/praxo-core` |
 | 注册表 | [npm](https://www.npmjs.com/package/@axisvela/praxo-core) |
 | 安装 | `npm install @axisvela/praxo-core` |
-| 当前源码版本 | `0.28.0` |
+| 当前源码版本 | `0.29.0` |
 | 注册表发布 | 已发布 |
-| 发布状态 | published 0.28.0 after staged approval; source tag typescript/v0.28.0; portable configuration |
-| 规范源码标签 | [`typescript/v0.28.0`](https://github.com/axisvela/praxo-core/tree/typescript/v0.28.0) |
+| 发布状态 | published 0.28.0 after staged approval; source tag typescript/v0.29.0; portable configuration |
+| 规范源码标签 | `typescript/v0.29.0`（暂存，尚未创建） |
 | 层级 | Core |
-| 契约 | `SPEC_VERSION` `0.4.0` |
+| 契约 | `SPEC_VERSION` `0.5.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/typescript/) / [English](https://axisvela.github.io/praxo-core/languages/typescript/) |
 | 许可证 | MIT |
 
@@ -40,7 +40,7 @@ npm install @axisvela/praxo-core
 | MCP client | native | `src/adapters/mcp.ts`; stdio, plus `src/adapters/mcp-http.ts` for Streamable HTTP 2025-03-26 |
 | Harmovela sink | native | `src/adapters/harmovela.ts` |
 | OpenTelemetry sink | native (transport seam) | `src/adapters/otel.ts` `OtelSink` and `OtelMetrics`; caller supplies OTLP/HTTP transport |
-| Subagent delegation | native | `src/delegation.ts` `SubagentManager` |
+| Subagent delegation | native (governed) | `src/contract04.ts` `DelegationManager`; shared DTOs in `src/delegation.ts`; legacy `SubagentManager` removed |
 | Retriever | native | `src/retriever.ts` `Document` and `Retriever` |
 
 ## 示例与教程

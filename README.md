@@ -9,12 +9,12 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Package | `@axisvela/praxo-core` |
 | Registry | [npm](https://www.npmjs.com/package/@axisvela/praxo-core) |
 | Install | `npm install @axisvela/praxo-core` |
-| Current version | `0.28.0` |
+| Current version | `0.29.0` |
 | Registry publication | published |
-| Publication status | published 0.28.0 after staged approval; source tag typescript/v0.28.0; portable configuration |
-| Canonical source tag | [`typescript/v0.28.0`](https://github.com/axisvela/praxo-core/tree/typescript/v0.28.0) |
+| Publication status | published 0.28.0 after staged approval; source tag typescript/v0.29.0; portable configuration |
+| Canonical source tag | `typescript/v0.29.0` (staged, not created) |
 | Tier | Core |
-| Contract | `SPEC_VERSION` `0.4.0` |
+| Contract | `SPEC_VERSION` `0.5.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/typescript/ |
 | License | MIT |
 
@@ -46,7 +46,7 @@ See the [full TypeScript README](language/typescript/README.md) for complete ins
 | MCP client | native | `src/adapters/mcp.ts`; stdio, plus `src/adapters/mcp-http.ts` for Streamable HTTP 2025-03-26 |
 | Harmovela sink | native | `src/adapters/harmovela.ts` |
 | OpenTelemetry sink | native (transport seam) | `src/adapters/otel.ts` `OtelSink` and `OtelMetrics`; caller supplies OTLP/HTTP transport |
-| Subagent delegation | native | `src/delegation.ts` `SubagentManager` |
+| Subagent delegation | native (governed) | `src/contract04.ts` `DelegationManager`; shared DTOs in `src/delegation.ts`; legacy `SubagentManager` removed |
 | Retriever | native | `src/retriever.ts` `Document` and `Retriever` |
 
 ## Examples
