@@ -13,8 +13,8 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 安装 | `npm install @axisvela/praxo-core` |
 | 当前源码版本 | `0.29.0` |
 | 注册表发布 | 已发布 |
-| 发布状态 | published 0.28.0 after staged approval; source tag typescript/v0.29.0; portable configuration |
-| 规范源码标签 | `typescript/v0.29.0`（暂存，尚未创建） |
+| 发布状态 | published 0.29.0 after staged approval; source tag typescript/v0.29.0; portable configuration |
+| 规范源码标签 | [`typescript/v0.29.0`](https://github.com/axisvela/praxo-core/tree/typescript/v0.29.0) |
 | 层级 | Core |
 | 契约 | `SPEC_VERSION` `0.5.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/typescript/) / [English](https://axisvela.github.io/praxo-core/languages/typescript/) |
